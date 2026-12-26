@@ -1,0 +1,57 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.R7lab/arxiv-radar",
+  "title": "arXiv-Radar: Papers, Code Links & Crossref Citations",
+  "description": "Zero-key arXiv paper search, GitHub/HF code link extraction, category feeds & Crossref citations.",
+  "version": "1.0.0",
+  "websiteUrl": "https://r7ai.xyz/arxiv",
+  "repository": {
+    "url": "https://github.com/R7lab/arxiv-radar",
+    "source": "github",
+    "id": "1512120089"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/R7lab/r7lab-mcp-actors/main/assets/r7lab-logo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "oci",
+      "identifier": "ghcr.io/r7lab/arxiv-radar:1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://r7ai.xyz/arxiv/api/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "freeTier": "Free zero-key remote MCP via https://r7ai.xyz/arxiv/api/mcp (15 calls/hr) or unlimited local Docker stdio",
+      "categories": [
+        "arxiv",
+        "research-papers",
+        "ai-papers",
+        "papers-with-code",
+        "crossref",
+        "science",
+        "search",
+        "academic"
+      ],
+      "tools": [
+        "search_arxiv_papers: Search the official arXiv Atom API by keywords, quoted phrases, author, or categories with automatic GitHub/HuggingFace/project link extraction, PDF & HTML5 URLs, venue/page comment parsing, and optional Crossref DOI citation counts",
+        "get_arxiv_category_latest: Stream the newest daily arXiv submissions across one or more subject categories (cs.AI, cs.LG, cs.CL, cs.CR, stat.ML, quant-ph, etc.) with automatic code repo link extraction and venue hints",
+        "lookup_arxiv_paper_citations: Look up exact arXiv paper IDs or arxiv.org URLs (new-style YYMM.NNNNN and legacy archive/YYMMNNN) and enrich with code links, PDF/HTML5 links, venue/page metadata, and live Crossref REST API DOI citation counts"
+      ]
+    }
+  }
+}
