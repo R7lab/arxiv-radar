@@ -5,6 +5,7 @@
 [![MCP 2025-03-26](https://img.shields.io/badge/MCP-2025--03--26-0ea5e9)](https://r7ai.xyz/arxiv/api/mcp)
 [![GHCR Multi-Arch](https://img.shields.io/badge/GHCR-amd64%20%7C%20arm64-334155)](https://github.com/R7lab/arxiv-radar/pkgs/container/arxiv-radar)
 [![Zero Dependencies](https://img.shields.io/badge/deps-Python%203.12%20stdlib-22c55e)](pyproject.toml)
+[![Glama MCP Server](https://glama.ai/mcp/servers/R7lab/arxiv-radar/badges/score.svg)](https://glama.ai/mcp/servers/R7lab/arxiv-radar)
 [![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-r7lab-arxiv-radar-ab9bd97e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-r7lab-arxiv-radar-ab9bd97e)
 
 
@@ -74,6 +75,12 @@ Claude Desktop / Cursor MCP config:
   }
 }
 ```
+
+### Try Online on Glama
+
+View the arXiv-Radar MCP server listing on [Glama (`R7lab/arxiv-radar`)](https://glama.ai/mcp/servers/R7lab/arxiv-radar) to:
+- Browse all 3 MCP tools, schemas, and the live quality score badge.
+- Test the server online before installing using [Glama MCP Inspector](https://glama.ai/mcp/inspector).
 
 ### MCP Tools
 
